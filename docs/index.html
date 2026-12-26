@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><title>SDR Scanner</title>
+<meta name="description" content="A radio scanner you run at home on a Raspberry Pi or a small Linux computer, with one to eight USB SDR receivers. Listen in any browser.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta property="og:title" content="SDR Scanner"><meta property="og:description" content="A radio scanner you run at home and listen to in any browser."><meta property="og:image" content="https://theferalgentleman.github.io/sdrscanner/img/dashboard.png">
+<style>
+:root{color-scheme:light dark;--sky:light-dark(#8ed1f0,#0d2b3e);--bg:light-dark(#fff,#0a1c28);--ink:light-dark(#0b2230,#eaf5fb);--soft:light-dark(#3b5564,#a9c3d1);--hot:light-dark(#c8320a,#ff8a5c);--on:light-dark(#fff,#0a1c28);--line:light-dark(#c9d9e2,#24495e)}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 "Avenir Next",Avenir,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
+a{color:inherit}a:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
+.band{padding:clamp(32px,5vw,64px) max(5vw,16px)}.in{max-width:1120px;margin:auto}.sky{background:var(--sky)}
+nav{display:flex;flex-wrap:wrap;gap:4px 24px;margin-bottom:clamp(28px,5vw,56px)}nav a{font-weight:600;padding:8px 0}nav a:first-child{margin-right:auto;text-decoration:none}
+h1{font-size:clamp(36px,6vw,64px);line-height:1.04;margin:0 0 18px;max-width:15ch;text-wrap:balance}h2{font-size:clamp(26px,3vw,34px);line-height:1.15;margin:0 0 10px}h3{font-size:20px;line-height:1.3;margin:0 0 4px}
+p{margin:0 0 12px;max-width:62ch}.lead{font-size:20px}
+.go{display:inline-flex;align-items:center;min-height:48px;padding:8px 20px;background:var(--hot);color:var(--on);font-weight:600;text-decoration:none;border-radius:6px;margin:10px 0 0}.go:hover{text-decoration:underline}
+.tell{border:2px solid var(--ink);padding:14px 16px;margin:28px 0 0;max-width:62ch}.tell p{margin:0}
+figure{margin:0}figure img{display:block;width:100%;height:auto;border:1px solid var(--line);border-radius:8px}figcaption{color:var(--soft);font-size:15px;margin-top:10px}
+.hear{list-style:none;padding:0;margin:26px 0 0}.hear li,.axis{display:grid;grid-template-columns:minmax(0,340px) minmax(0,1fr);gap:4px 28px;align-items:center}.hear li{padding:10px 0;border-top:1px solid var(--line)}
+.n strong,.n span{display:block;line-height:1.35}.n span{color:var(--soft);font-size:15px}
+.track{position:relative;height:14px;background:var(--line);border-radius:3px}.track i{position:absolute;top:-5px;bottom:-5px;background:var(--hot);border-radius:2px;min-width:5px}
+.axis div{position:relative;height:26px;grid-column:2;border-top:1px solid var(--line);font-size:14px;color:var(--soft)}.axis span{position:absolute;transform:translateX(-50%);top:4px}
+.what{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:26px 48px;margin-top:24px}.what p{margin:0}
+@media(max-width:720px){.hear li,.axis,.what{grid-template-columns:minmax(0,1fr)}.axis div{grid-column:1}.hear li{gap:12px}}
+</style></head><body>
+<header class="band sky"><div class="in">
+<nav aria-label="Main"><a href="./">SDR Scanner</a><a href="https://github.com/theferalgentleman/sdrscanner/wiki">Wiki</a><a href="hardware.html">Hardware</a><a href="https://github.com/theferalgentleman/sdrscanner">GitHub</a></nav>
+<h1>Your own radio scanner, in any browser</h1>
+<p class="lead">Plug one to eight USB SDR receivers into a Raspberry Pi or a small Linux computer. SDR Scanner listens, records, and plays it all on your phone or computer at home.</p>
+<a class="go" href="https://github.com/theferalgentleman/sdrscanner/wiki/What-you-need">See what you need</a>
+<div class="tell"><p><strong>Not released yet.</strong> The installer is being built, so there is nothing to download today. On <a href="https://github.com/theferalgentleman/sdrscanner">GitHub</a>, choose Watch, Custom, Releases to hear when there is.</p></div>
+</div></header>
+<main>
+<section class="band"><div class="in"><figure><img src="img/dashboard.png" width="1382" height="496" alt="The dashboard. Two scan groups are running: two receivers share 89 channels in 13 windows, and a third watches two channels."><figcaption>The dashboard shows what each receiver is doing. Here two of them share one list of channels.</figcaption></figure></div></section>
+<section class="band" style="padding-top:0"><div class="in"><h2>What you can hear</h2><p>It depends on your receiver, your antenna and where you live. These are the usual places to look in the US.</p>
+<ul class="hear">
+<li><div class="n"><strong>Shortwave and ham HF</strong><span>2.3–26 MHz · Needs a receiver that reaches HF</span></div><div class="track" aria-hidden="true"><i style="left:18.7%;width:29.7%"></i></div></li>
+<li><div class="n"><strong>CB radio</strong><span>27 MHz</span></div><div class="track" aria-hidden="true"><i style="left:48.8%;width:0.9%"></i></div></li>
+<li><div class="n"><strong>FM broadcast</strong><span>88–108 MHz · HD Radio too</span></div><div class="track" aria-hidden="true"><i style="left:63.3%;width:2.5%"></i></div></li>
+<li><div class="n"><strong>Aircraft and towers</strong><span>118–137 MHz</span></div><div class="track" aria-hidden="true"><i style="left:66.9%;width:1.8%"></i></div></li>
+<li><div class="n"><strong>Ham, 2 meters</strong><span>144–148 MHz · Analog, DMR, Fusion, D-STAR</span></div><div class="track" aria-hidden="true"><i style="left:69.3%;width:0.9%"></i></div></li>
+<li><div class="n"><strong>Public safety, marine, railroad</strong><span>150–174 MHz</span></div><div class="track" aria-hidden="true"><i style="left:69.8%;width:1.8%"></i></div></li>
+<li><div class="n"><strong>NOAA weather</strong><span>162.4–162.55 MHz · With alerts</span></div><div class="track" aria-hidden="true"><i style="left:70.7%;width:0.9%"></i></div></li>
+<li><div class="n"><strong>Ham, 70 centimeters</strong><span>420–450 MHz · Analog, DMR, Fusion, D-STAR</span></div><div class="track" aria-hidden="true"><i style="left:82.4%;width:0.9%"></i></div></li>
+<li><div class="n"><strong>Public safety, business, FRS</strong><span>450–470 MHz</span></div><div class="track" aria-hidden="true"><i style="left:83.3%;width:0.9%"></i></div></li>
+<li><div class="n"><strong>Trunked public safety</strong><span>769–869 MHz · P25</span></div><div class="track" aria-hidden="true"><i style="left:89.8%;width:1.5%"></i></div></li>
+</ul><div class="axis" aria-hidden="true"><div><span style="left:8.5%">1</span><span style="left:36.7%">10</span><span style="left:64.9%">100</span><span style="left:93.0%">1,000</span></div></div><p style="color:var(--soft);font-size:15px;margin-top:8px">Scale in MHz. Encrypted calls can't be played.</p></div></section>
+<section class="band sky"><div class="in"><h2>What it does with it</h2>
+<div class="what">
+<div><h3>Scans together</h3><p>Receivers share the work. One can stay on a busy channel while the others keep looking.</p></div>
+<div><h3>Records every call</h3><p>Search, replay and download what you missed.</p></div>
+<div><h3>Finds channels near you</h3><p>From FCC licences, repeater lists and set plans such as marine and railroad.</p></div>
+<div><h3>Watches the weather</h3><p>Reads alerts from nearby NOAA stations and checks them online. Keep another source of warnings too.</p></div>
+<div><h3>Joins the ham networks</h3><p>Licensed hams can listen to BrandMeister and D-STAR reflectors over the internet.</p></div>
+<div><h3>Stays at home</h3><p>Recordings stay on your scanner. No account is needed to scan, and it never transmits.</p></div>
+</div><p style="margin-top:28px"><a href="https://github.com/theferalgentleman/sdrscanner/wiki/Features">All features</a></p></div></section>
+<section class="band"><div class="in"><h2>What you need</h2><p>A Raspberry Pi 4 or a 64-bit computer with Debian or Ubuntu, one SDR receiver, and an antenna. The antenna matters most.</p><p><a href="hardware.html">Recommended hardware</a></p></div></section>
+<section class="band" style="padding-top:0"><div class="in"><h2>Say thanks</h2><p>SDR Scanner is free for personal use. If it earned a spot in your shack, buy me a cigar. If it replaced your $700 scanner, I won't turn down a box.</p><p>Venmo: <a href="https://venmo.com/theferalgentleman">@theferalgentleman</a></p><p>Totally optional. It unlocks nothing extra and isn't tax-deductible. Please write SDR Scanner in the payment note.</p></div></section>
+</main>
+<footer class="band sky" style="padding-block:28px"><div class="in"><p style="margin:0">Free for personal use. <a href="https://github.com/theferalgentleman/sdrscanner/blob/main/LICENSE.md">Terms</a> · <a href="https://github.com/theferalgentleman/sdrscanner/wiki/Privacy">Privacy</a></p></div></footer>
+</body></html>
