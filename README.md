@@ -1,40 +1,90 @@
 # SDR Scanner
 
-**A radio scanner you run at home, on a Raspberry Pi or a small Linux computer, with one to eight USB SDR receivers. Listen from any phone or computer on your network.**
+*Brought to you by KE4LPL*
 
-It scans, records what it hears, and decodes digital voice. It only receives. It never transmits.
+**Hear the whole window, not one channel at a time.**
 
-![The dashboard, with three SDR receivers scanning two groups of channels](docs/img/dashboard.png)
+Start with one SDR receiver and scale from there. SDR Scanner turns a Raspberry Pi or a Linux PC into a scanner that decodes, records and replays what it hears. Plug in a speaker, or listen anywhere on your network with a browser.
 
-> **Not released yet.** The scanner runs at its author's home. The installer for everybody else is being built, so there is nothing to download today. Choose **Watch › Custom › Releases** at the top of this page to hear when there is.
+**Limited only by your SDR receivers and the power of the computer that runs them.**
+
+![Example dashboard: sdr1 is receiving an analog repeater, and sdr2 a DMR call on a BrandMeister talkgroup with the call sign looked up, both in one scan group, while a third scans an HF group](docs/img/dashboard-example.png)
+
+*Example with made-up calls.*
+
+## Get started
+
+Paste one line into a terminal on the Raspberry Pi or PC:
+
+```
+[INSTALL LINE GOES HERE WHEN THE INSTALLER IS READY]
+```
+
+When it finishes, open the scanner in a browser. A setup guide helps you plug in your SDR receivers and choose your first channels. See the [install steps](https://github.com/theferalgentleman/sdrscanner/wiki/Installing).
+
+## What makes it different
+
+A conventional scanner stops on one frequency at a time. An RTL-SDR receiver hears about 1.8 MHz at once, so SDR Scanner groups your channels into windows of that width and listens to everything in a window together.
+
+| | Conventional scanner | SDR Scanner |
+| --- | --- | --- |
+| **Listens to** | One channel at a time | Every channel in the window |
+| **Two calls at once** | You hear one | Both are decoded and recorded |
+| **Programming** | Rigid: frequency, mode and tone set for every channel | Just a frequency. It detects the mode, the tones and even a station's CW ID |
+| **Changing your mind** | One and done. To go back, you program it again | Roll back one change or a group of them. Nothing is saved until you review and commit it, and every save makes a backup you can restore |
+| **To cover more** | Buy another scanner | Add another SDR receiver |
+| **After the call** | Gone, unless you recorded it | Saved, searchable and ready to replay |
+
+Mode detection covers FM and digital voice. For AM, SSB, CW and NXDN channels, you pick the mode.
+
+In one test, three SDR receivers on a Raspberry Pi 4 swept 270 frequencies in 2.4 seconds.
 
 ## What it does
 
-- **Scans with up to 8 SDR receivers at once.** They share the work, so one can stay on a busy channel while the others keep looking.
-- **Hears analog and digital.** FM, AM, SSB and CW, plus DMR, P25, Fusion, D-STAR, NXDN, dPMR and M17.
-- **Records every call**, so you can search, replay and download what you missed.
-- **Finds channels near you** from public lists, such as FCC licences and ham repeaters.
-- **Watches for weather alerts** from NOAA stations, by radio and online.
-- **Works from the sofa.** There is a listening page made for phones.
+- **Analog and digital, side by side.** FM, AM, SSB and CW, plus DMR, P25 Phase 1 and 2, System Fusion, D-STAR, NXDN, dPMR and M17. It follows P25 trunked systems too.
+- **Shortwave and HF.** With an SDR receiver that reaches HF, such as the RTL-SDR Blog V4Lc, coverage starts at 0.5 MHz. Scan your HF calling channels, tune the shortwave and ham bands in AM, USB, LSB or CW, and check the guide for which broadcasts are on the air now.
+- **Recordings you can search.** Find a call by time, channel, tone, talkgroup or call sign, then play, download or share it.
+- **Secure recordings.** Every recording gets a SHA-256 fingerprint, tracked with its details. Change the audio and the fingerprint no longer matches, so tampering shows.
+- **Easy to program.** Pick channels near you from FCC licences and ham repeater lists. Add your own RadioReference Premium account (not included) for agencies and trunked systems.
+- **Flexible setup.** You decide how to group channels, which SDR receivers each group uses, and whether each channel is played, recorded or both.
+- **Who is talking.** Digital calls show talkgroups and radio IDs, and ham calls show call signs. A report charts who talks, where and when.
+- **Tune by hand.** VFO mode gives you a live spectrum and waterfall, great for exploring a band or tracking down an unknown signal. Automatic identification gives its best guess at what you found.
 
-The [feature page](https://github.com/theferalgentleman/sdrscanner/wiki/Features) has the full list.
+There is more: self-setting squelch, weather alerts (never your only source of warnings), BrandMeister and D-STAR over the internet for licensed hams, a page made for phones, and an API. Call transcripts are coming later. See [all features](https://github.com/theferalgentleman/sdrscanner/wiki/Features) and [modes and bands](https://github.com/theferalgentleman/sdrscanner/wiki/Modes-and-bands).
 
-## Find your way
+It doesn't play encrypted calls or follow NXDN or IDAS trunking.
 
-| Page | What is there |
-| --- | --- |
-| [Website](https://theferalgentleman.github.io/sdrscanner/) | The short tour |
-| [What you need](https://github.com/theferalgentleman/sdrscanner/wiki/What-you-need) | Computer, radio hardware, network |
-| [Recommended hardware](https://theferalgentleman.github.io/sdrscanner/hardware.html) | Parts that go together |
-| [Accounts](https://github.com/theferalgentleman/sdrscanner/wiki/Accounts) | None are needed to scan. Some features use one |
-| [Privacy](https://github.com/theferalgentleman/sdrscanner/wiki/Privacy) | What stays at home, and which services the scanner contacts |
-| [Questions](https://github.com/theferalgentleman/sdrscanner/wiki/Questions) | Short answers |
+## What you need
+
+- **A 64-bit computer.** The installer stops on 32-bit systems and on versions older than these:
+    - Raspberry Pi 4 with 64-bit Raspberry Pi OS, based on Debian 13
+    - Intel or AMD computer with 64-bit Debian 13 or Ubuntu 26.04
+- **One USB SDR receiver to start.** Tested so far: the Nooelec NESDR SMArt v5 and the RTL-SDR Blog V4Lc. Others with the same RTL2832U chip will likely work, and more will be tested in the future
+- **An antenna** for the bands you want to hear
+- **A home network.** Internet is only needed to install, to download channel lists and for online features such as call sign lookups
+
+No account is needed to scan. See the [full list](https://github.com/theferalgentleman/sdrscanner/wiki/What-you-need) and [recommended hardware](https://theferalgentleman.github.io/sdrscanner/hardware.html).
+
+SDR Scanner is made for your home network, so don't open it to the internet. Laws on listening to and recording radio calls differ from place to place, so check yours.
+
+## Learn more
+
+- [Website](https://theferalgentleman.github.io/sdrscanner/): the short tour
+- [Wiki](https://github.com/theferalgentleman/sdrscanner/wiki): features, accounts, listening and installing
+- [Privacy](https://github.com/theferalgentleman/sdrscanner/wiki/Privacy): what stays at home, and which services the scanner contacts
+- [Questions](https://github.com/theferalgentleman/sdrscanner/wiki/Questions): short answers
+
+## Request a feature or report a bug
+
+- [Request a feature](https://github.com/theferalgentleman/sdrscanner/discussions/categories/ideas), or vote for one that somebody else asked for
+- [Ask a question](https://github.com/theferalgentleman/sdrscanner/discussions/categories/q-a)
+- [Report a bug](https://github.com/theferalgentleman/sdrscanner/issues/new/choose)
+
+You need a free GitHub account. Everything you post is public, so leave out your address and passwords.
 
 ## About this repository
 
-This is the public home of SDR Scanner: its documentation, and later its downloads. The program's source code is not published here.
-
-SDR Scanner is free for personal use. See [LICENSE.md](LICENSE.md).
+This is the public home of SDR Scanner: its documentation and its downloads. The source code is not published here. The terms of use are in [LICENSE.md](LICENSE.md).
 
 ## Say thanks
 
