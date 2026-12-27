@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Request a feature
+    url: https://github.com/theferalgentleman/sdrscanner/discussions/categories/ideas
+    about: Suggest an idea, or vote for one that somebody else asked for.
+  - name: Ask a question
+    url: https://github.com/theferalgentleman/sdrscanner/discussions/categories/q-a
+    about: Get help with installing or using SDR Scanner.

@@ -1,0 +1,43 @@
+name: Bug report
+description: Something in SDR Scanner doesn't work as it should
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: "This form is public. Leave out your address, passwords, account names and API keys, and check your screenshots for them too."
+  - type: textarea
+    id: what
+    attributes:
+      label: What went wrong?
+      description: Say what you did, what you expected, and what happened instead.
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: SDR Scanner version
+      description: The release you installed. If you don't know, write "not sure".
+    validations:
+      required: true
+  - type: dropdown
+    id: computer
+    attributes:
+      label: What does it run on?
+      options:
+        - Raspberry Pi 4
+        - Raspberry Pi 5
+        - PC with Debian
+        - PC with Ubuntu
+        - Something else
+    validations:
+      required: true
+  - type: input
+    id: receivers
+    attributes:
+      label: Which SDR receivers, and how many?
+      placeholder: 2 × Nooelec NESDR SMArt v5
+  - type: textarea
+    id: more
+    attributes:
+      label: Anything else that helps
+      description: Screenshots, the channel's mode, or when it started.
