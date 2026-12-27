@@ -31,7 +31,7 @@ A conventional scanner stops on one frequency at a time. An RTL-SDR receiver hea
 | **Listens to** | One channel at a time | Every channel in the window |
 | **Two calls at once** | You hear one | Both are decoded and recorded |
 | **Programming** | Rigid: frequency, mode and tone set for every channel | Just a frequency. It detects the mode, the tones and even a station's CW ID |
-| **Changing your mind** | One and done. To go back, you program it again | Roll back one change or a group of them. Nothing is saved until you review and commit it, and every save makes a backup you can restore |
+| **Changing your mind** | One and done. To go back, you program it again | Undo any single change before you commit it. Nothing is saved until you do. Every save makes a backup, so you can roll back a whole group of changes later |
 | **To cover more** | Buy another scanner | Add another SDR receiver |
 | **After the call** | Gone, unless you recorded it | Saved, searchable and ready to replay |
 
