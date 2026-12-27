@@ -20,7 +20,7 @@ Paste one line into a terminal on the Raspberry Pi or PC:
 [INSTALL LINE GOES HERE WHEN THE INSTALLER IS READY]
 ```
 
-When it finishes, open the scanner in a browser. A setup guide helps you plug in your SDR receivers and choose your first channels. See the [install steps](https://github.com/theferalgentleman/sdrscanner/wiki/Installing).
+When it finishes, open the scanner in a browser. A setup guide helps you plug in your SDR receivers and choose your first channels. See the [install steps](INSTALL.md).
 
 ## What makes it different
 
