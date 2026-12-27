@@ -8,7 +8,7 @@ Start with one SDR receiver and scale from there. SDR Scanner turns a Raspberry 
 
 **Limited only by your SDR receivers and the power of the computer that runs them.**
 
-![Example dashboard: sdr1 is receiving an analog repeater, and sdr2 a DMR call on a BrandMeister talkgroup with the call sign looked up, both in one scan group, while a third scans an HF group](docs/img/dashboard-example.png)
+![Example dashboard: sdr1 is receiving two analog calls at once, sdr2 a DMR call with the call sign looked up, sdr3 is scanning an HF group, and an internet group follows 20 DMR talkgroups, two of them active, and 4 D-STAR reflectors](docs/img/dashboard-example.png)
 
 *Example with made-up calls.*
 
