@@ -90,6 +90,7 @@ This is the public home of SDR Scanner: its documentation and its downloads. The
 
 SDR Scanner is free for personal use. If it earned a spot in your shack, buy me a cigar. If it replaced your $700 scanner, I won't turn down a box.
 
-Venmo: [@theferalgentleman](https://venmo.com/theferalgentleman)
+- Venmo: [@theferalgentleman](https://venmo.com/theferalgentleman)
+- PayPal: [@theferalgentleman](https://paypal.me/theferalgentleman)
 
 Totally optional. It unlocks nothing extra and isn't tax-deductible. Please write SDR Scanner in the payment note.
