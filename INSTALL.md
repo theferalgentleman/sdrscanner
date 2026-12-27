@@ -100,8 +100,8 @@ You don't need any of these to scan. If you want one, have its details ready. If
 | --- | --- | --- |
 | **RadioReference** | Agency names, talkgroups and trunked systems | Your sign-in for a paid Premium account, and your own free [API key](https://www.radioreference.com/account/api/apply). Apply early, because each request is reviewed |
 | **QRZ.com** | Names for call signs outside the US | Your sign-in, with a paid subscription that includes XML data |
-| **BrandMeister** | Ham DMR talkgroups over the internet | Your call sign, DMR ID (free at [radioid.net](https://radioid.net)), hotspot password and API key |
-| **D-STAR reflectors** | D-STAR over the internet | Your call sign |
+| **BrandMeister** (licensed hams) | Ham DMR talkgroups over the internet | Your call sign, DMR ID, hotspot password and API key. First get a free DMR ID at [radioid.net](https://radioid.net/), then [register with BrandMeister](https://brandmeister.network/). Volunteers approve new accounts, which can take more than 48 hours |
+| **D-STAR reflectors** (licensed hams) | D-STAR over the internet | Your call sign, registered for D-STAR. [Register here](https://regist.dstargateway.org/) |
 
 These are separate companies with their own fees and rules. [Accounts](https://github.com/theferalgentleman/sdrscanner/wiki/Accounts) has more about each one.
 
