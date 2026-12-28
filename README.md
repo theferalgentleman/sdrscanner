@@ -75,7 +75,7 @@ SDR Scanner is made for your home network, so don't open it to the internet. Law
 
 - [Install steps](INSTALL.md): from an empty memory card to your first call
 - [Website](https://theferalgentleman.github.io/sdrscanner/): the short tour
-- [Brochure](docs/SDR-Scanner-brochure.pdf): ten pages, PDF
+- [Brochure](SDR-Scanner-brochure.pdf): ten pages, PDF
 - [Wiki](https://github.com/theferalgentleman/sdrscanner/wiki): features, accounts, listening and installing
 - [Privacy](https://github.com/theferalgentleman/sdrscanner/wiki/Privacy): what stays at home, and which services the scanner contacts
 - [Questions](https://github.com/theferalgentleman/sdrscanner/wiki/Questions): short answers
