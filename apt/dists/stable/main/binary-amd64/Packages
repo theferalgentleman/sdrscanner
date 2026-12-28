@@ -1,0 +1,20 @@
+Package: sdrscanner
+Version: 1.0.0
+Architecture: amd64
+Maintainer: SDR Scanner <noreply@example.invalid>
+Section: hamradio
+Priority: optional
+Installed-Size: 160092
+Depends: libc6 (>= 2.38), libstdc++6, libusb-1.0-0, systemd (>= 257), ffmpeg, rtl-sdr, openssl, ca-certificates, iproute2, iputils-arping
+Recommends: chrony, gpsd, alsa-utils, avahi-daemon, multimon-ng, nftables, polkitd
+Suggests: network-manager
+Description: Scanner for SDR receivers, used from a browser
+ Scans, plays and records radio with one or more RTL-SDR receivers, on your
+ own network. Four services start with the computer. It brings its own Node.js
+ and its own SDR receiver driver, and leaves the system's alone.
+ .
+ After installing: sudo sdrscanner setup
+Filename: pool/sdrscanner_1.0.0_amd64.deb
+Size: 35869372
+MD5sum: 9eae4b5ada2800eb886dac613ef08872
+SHA256: 3d7865942c952fb79b2119aa389abd1c0b7ca421dd26d7c5c81822b47fe1e058

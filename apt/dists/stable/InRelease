@@ -1,0 +1,22 @@
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA512
+
+Origin: SDR Scanner
+Label: SDR Scanner
+Suite: stable
+Codename: stable
+Architectures: amd64 arm64
+Components: main
+Date: Mon, 28 Dec 2026 00:58:38 UTC
+SHA256:
+ 31a53580e5ebd737fb7bbbd0417d9edf69f665cdf81e2a896535442d431cffdd 907 main/binary-amd64/Packages
+ 42813cf21f00d0a10a67bdd4c59f23e61e8195a0cfa5bbf0ca5a6bce5b3f16ba 605 main/binary-amd64/Packages.gz
+ af251edb371342b77ed5aae521866328d471eca6d15f2f3c398807ddb75b9f57 907 main/binary-arm64/Packages
+ 975d652943b877db533917ef7ebca3be5a94894733515cb289e59eacbb20b2a8 607 main/binary-arm64/Packages.gz
+-----BEGIN PGP SIGNATURE-----
+
+iHUEARYKAB0WIQQwkTpMPNn37fGVm0hVXGn7Ov4ghAUCazG0PgAKCRBVXGn7Ov4g
+hJ1jAQD/GRWvClKduwqRXh1Ylk6x/uo6+m1YTtD9B2hRL/OvJwD+KiAxF3LY7+nT
+pNRY/FWhWRPJr82AtyuxM6DDvJmg5gw=
+=PTsg
+-----END PGP SIGNATURE-----
