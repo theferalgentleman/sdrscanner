@@ -22,6 +22,8 @@ When it is done, open the scanner in a browser. A setup guide helps you plug in 
 
 **New to this? Follow the [install steps](INSTALL.md)**, from an empty memory card to your first call.
 
+<a href="architecture.jpg"><img src="architecture.jpg" width="100%" alt="How SDR Scanner works: SDR receivers sweep windows of channels, parallel decoders and a DVR queue turn them into calls, and every call can be recorded while selected groups play live"></a>
+
 <a href="docs/img/dashboard-example.png"><img src="docs/img/dashboard-example.png" width="50%" alt="Example dashboard: sdr1 is receiving two analog calls at once, sdr2 a DMR call with the call sign looked up, sdr3 is scanning an HF group, and an internet group follows 20 DMR talkgroups, two of them active, and 4 D-STAR reflectors"></a>
 
 *Example with made-up calls. Click the picture to see it full size.*
